@@ -1,0 +1,8 @@
+# Ignore all the files with these extensions.
+*.exe
+*.x
+*.log
+
+# Ignore the following directories.
+.vs/
+build/
