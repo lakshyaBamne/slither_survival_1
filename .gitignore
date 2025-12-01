@@ -4,5 +4,7 @@
 *.log
 
 # Ignore the following directories.
+.cache/
+.vscode/
 .vs/
 build/
