@@ -5,4 +5,6 @@
 
 # Ignore the following directories.
 .vs/
+.vscode/
+.cache/
 build/
